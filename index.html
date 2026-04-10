@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruang Belajar Neox</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="bg-music" src="musik-belajar.mp3" loop autoplay></audio>
+
+    <header class="hero" id="hero-section">
+        <div class="profile-container">
+            <img src="https://via.placeholder.com/150" alt="Foto Profil" class="profile-pic">
+            <h1>Neox</h1>
+            <p class="education-level">Siswa SMA - MIPA</p>
+            <p class="bio">Selamat datang di ruang belajarku. Mari jelajahi materi dengan santai.</p>
+            <button onclick="scrollToLessons()" class="btn-mulai">Mulai Belajar</button>
+        </div>
+    </header>
+
+    <section class="lessons-section" id="lessons">
+        <h2>Materi Pelajaran</h2>
+        <div class="slider-container">
+            <article class="slide-card">
+                <h3>Fisika: Termodinamika</h3>
+                <p>Ringkasan materi tentang hukum termodinamika dan penerapannya dalam pemanasan global...</p>
+                <a href="#" class="btn-baca">Baca Selengkapnya</a>
+            </article>
+            <article class="slide-card">
+                <h3>Pemrograman Web</h3>
+                <p>Dasar-dasar HTML, CSS, dan JavaScript untuk membangun website interaktif...</p>
+                <a href="#" class="btn-baca">Baca Selengkapnya</a>
+            </article>
+            <article class="slide-card">
+                <h3>Sejarah: Kerajaan Nusantara</h3>
+                <p>Menelusuri jejak dan pengaruh Kerajaan Singasari di Nusantara...</p>
+                <a href="#" class="btn-baca">Baca Selengkapnya</a>
+            </article>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <h2>Kirim Masukan</h2>
+        <form action="https://formspree.io/f/mvzvjakd" method="POST" class="contact-form">
+            <input type="text" name="nama" placeholder="Nama Anda" required>
+            <input type="email" name="email" placeholder="Email Anda" required>
+            <textarea name="pesan" rows="4" placeholder="Ketik masukan Anda di sini..." required></textarea>
+            <button type="submit" class="btn-kirim">Kirim ke Email</button>
+        </form>
+    </section>
+
+    <footer>
+        <p id="secret-door">© 2026 Ruang Belajar. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
